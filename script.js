@@ -1,9 +1,8 @@
 function checkPassword() {
   const input = document.getElementById("passwordInput").value;
-  const correct = "Anjali";
+  const correct = "Anjali"; // change this to your chosen password
   if (input === correct) {
-    document.getElementById("message").classList.remove("hidden");
-    // notification code will be added here later
+    window.location.href = "message.html";
   } else {
     alert("Incorrect name. Try again.");
   }
