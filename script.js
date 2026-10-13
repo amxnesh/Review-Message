@@ -4,7 +4,7 @@ function checkPassword() {
 
   if (input === correct) {
     // Send email via EmailJS
-    emailjs.send("service_rslfqppe", "template_xxxxx", {  // replace template_xxxxx with your Template ID
+    emailjs.send("service_rslfqppe", "template_izfmdg9", {  // replace template_xxxxx with your Template ID
       name: input,
       message: "Password entered correctly. Redirecting to message page."
     }).then(function(response) {
