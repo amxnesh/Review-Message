@@ -27,6 +27,13 @@ h2 {
   letter-spacing: 2px;
 }
 
+.browser-note {
+  font-size: 14px;
+  color: #666;       /* subtle gray */
+  font-style: italic;
+  margin-top: -5px;  /* pulls it closer to the heading */
+}
+
 input {
   padding: 12px;
   border: none;
