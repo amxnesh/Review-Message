@@ -84,3 +84,9 @@ button:hover {
   line-height: 1.6;
   font-size: 16px;
 }
+.message-image {
+  width: 300px;       /* resize the image */
+  border-radius: 8px; /* rounded corners */
+  margin-top: 15px;
+  display: block;
+}
